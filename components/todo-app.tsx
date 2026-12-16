@@ -72,9 +72,9 @@ export function TodoApp() {
         autoFocus
       />
       <Tabs value={filter} onValueChange={(v) => setFilter(v as Filter)}>
-        <TabsList aria-label="필터">
+        <TabsList aria-label="필터" className="w-full">
           {FILTERS.map(({ value, label }) => (
-            <TabsTrigger key={value} value={value}>
+            <TabsTrigger key={value} value={value} className="flex-1">
               {label}
             </TabsTrigger>
           ))}
